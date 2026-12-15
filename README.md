@@ -1,6 +1,8 @@
 
-Network Intrusion Detection Analysis Using CIC-IDS-2017
+Network Intrusion Detection Analysis 
+
 Introduction
+
 Network security is an important aspect of cybersecurity, as organizations increasingly depend on computer networks to store, process and exchange information. However, these networks face various security threats, including malicious activities, unauthorized access, denial-of-service attacks and other forms of network intrusions.
 
 Network intrusion detection involves monitoring and analysing network traffic to identify suspicious activities that may compromise the confidentiality, integrity and availability of computer systems. Different types of cyberattacks generate different patterns in network traffic, which can be examined using data analytics techniques.
